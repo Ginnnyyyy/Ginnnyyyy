@@ -17,6 +17,10 @@ HawkerSense brings sales recording, stock management and demand forecasts into o
 - Designing review steps around uncertain photo extraction and AI suggestions.
 - Connecting a React interface to a Python API and managed cloud services.
 
+## Process improvement case study
+
+[View the current/proposed process, workflow requirements and acceptance scenarios](hawkersense-process-case-study.md). This is a retrospective analysis of the project, not a claim of a separate client consulting engagement.
+
 ## Status and limits
 The project includes a deployed application and a sample workspace. The demonstration and benchmark data are generated; they do not establish real-world waste reduction. Forecasts have uncertainty, and supplier ordering is not automated.
 

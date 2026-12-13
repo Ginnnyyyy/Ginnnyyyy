@@ -22,6 +22,15 @@ Power BI implementation: the data model, DAX measures, interactive visuals, coun
 - Building visuals around specific analytical questions.
 - Distinguishing historical values, regression baselines and target scenarios.
 
+## Report screenshot
+
+![Power BI report development screenshot showing internet use by country, the internet-use gap and patent applications per million residents](../assets/power-bi-descriptive-evidence.png)
+
+*Actual screenshot retained from report development. This is a project artifact, not a recreated interface. The final report includes additional DAX measures, filters and diagnostic/predictive views.*
+
+## One finding
+The internet-use gap between Germany and Poland narrowed from **9.50 percentage points in 2018 to 4.92 in 2024**. Germany still had the higher computer-technology patent rate. The indicators should be interpreted separately; more digital access does not, by itself, establish greater innovation.
+
 ## Interpretation limits
 Internet use is a proxy for digital access, and one patent category covers only part of innovation. Fourteen observations support a small exploratory study. Association does not establish causation, and two-year projections are scenarios rather than reliable long-range predictions.
 
